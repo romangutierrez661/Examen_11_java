@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Examen</title>
+
+<style>
+    body { font-family: Arial; text-align: center; margin-top: 50px; }
+    #saludo { color: #2c3e50; }
+</style>
+</head>
+<body>
+    <div>
+    <h1 id="saludo">Hola, invitado</h1>
+    <input type="text" id="inputNombre" placeholder="Tu nombre">
+    <button id="btnGuardar">Guardar Nombre</button>
+</div>
+
+<div id="contenedor">
+    <h3>Mis Gastos</h3>
+    <form id="formGasto">
+        <input type="text" id="nombreGasto" placeholder="Concepto (Ej. Comida)">
+        <input type="number" id="montoGasto" placeholder="Monto ($)">
+        <button type="submit">Registrar</button>
+    </form>
+    <p id="error" style="color: red;"></p>
+    <h4>Total Acumulado: $<span id="totalDisplay">0</span></h4>
+</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
